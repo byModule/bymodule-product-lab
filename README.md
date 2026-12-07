@@ -21,6 +21,10 @@ This repository documents selected product decisions, engineering trade-offs, an
 
 Each document is available in English, with a French version alongside (`.fr.md`).
 
+## Toolkit
+
+The [toolkit](toolkit/README.md) holds reusable material from my Product Management work on Module: 12 Markdown [templates](toolkit/templates/README.md) (AI feature PRD, user stories, evaluation rubric, tracking plan and more), generated from the templates library on bymodule.com, and 3 [Agent Skills](toolkit/skills/README.md) to install in Claude or Claude Code.
+
 ## What changed (October 2026)
 
 When I published this lab in September, it held a case study and an architecture overview. From October 2026 it also holds:

@@ -21,6 +21,10 @@ Ce dépôt documente une sélection de décisions produit, d'arbitrages techniqu
 
 Chaque document existe en anglais, avec sa version française à côté (`.fr.md`).
 
+## Boîte à outils
+
+La [boîte à outils](toolkit/README.fr.md) rassemble du matériel réutilisable issu de mon travail de Product Management sur Module : 12 [modèles](toolkit/templates/README.fr.md) en Markdown (PRD de fonctionnalité IA, user stories, grille d'évaluation, plan de tracking et d'autres), générés à partir de la bibliothèque de modèles de bymodule.com, et 3 [Agent Skills](toolkit/skills/README.fr.md) à installer dans Claude ou Claude Code.
+
 ## Ce qui a changé (octobre 2026)
 
 À sa publication en septembre, ce lab contenait une étude de cas et une vue d'ensemble de l'architecture. Depuis octobre 2026, il contient aussi :
