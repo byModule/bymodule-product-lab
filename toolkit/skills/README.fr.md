@@ -34,6 +34,33 @@ cp -r ai-prd-review ~/.claude/skills/
 
 Claude Code prend en compte les nouvelles skills sans redémarrage. Formulez une demande qui correspond à la description (« relis ce PRD de fonctionnalité IA ») ou appelez la skill par son nom : `/ai-prd-review`.
 
+## Skills recommandées d'autres auteurs
+
+Skills et plugins que j'utilise ou que je recommande en complément, classés par usage. Ils appartiennent à leurs auteurs : vérifiez la licence et les instructions d'installation de chaque dépôt.
+
+| Usage | Skill ou plugin | Ce qu'elle fait |
+| --- | --- | --- |
+| Cadrer et réfléchir | [grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) (Matt Pocock) | Vous interroge sans relâche jusqu'à ce qu'un plan soit entièrement clair. |
+| Écrire des skills | [skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) (Anthropic) | La skill d'Anthropic pour créer et améliorer des skills. |
+| Travailler avec un agent de code | [ponytail](https://github.com/DietrichGebert/ponytail) | Pousse l'agent à écrire le moins de code possible qui marche. |
+| | [caveman](https://github.com/JuliusBrussee/caveman) | Réponses brèves, moins de tokens. |
+| | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | Empêche l'agent de noyer la réponse. |
+| | [claude-mem](https://github.com/thedotmack/claude-mem) | Garde le contexte d'une session à l'autre en capturant et en résumant ce que l'agent a fait. |
+| | [floorplan](https://github.com/haydenschmitty/floorplan) | Dessine une carte de votre code en langage courant. |
+| | [agent-browser](https://github.com/vercel-labs/agent-browser) (Vercel) | Ligne de commande d'automatisation de navigateur pour agents IA. |
+| Design et interface | [web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) (Vercel) | Relit le code d'interface au regard des bonnes pratiques web. |
+| | [hallmark](https://github.com/Nutlope/hallmark) | Évite aux interfaces générées l'air « fait par une machine ». |
+| | [anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Règles contre les sorties IA génériques, pour l'interface, le texte et le code. |
+| | [unslop](https://github.com/heydamir/unslop) | Transforme une interface à l'air généré en interface designée. |
+| | [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) (Anthropic) | Crée affiches et visuels (PNG, PDF) à partir d'une philosophie de design. |
+| | [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | Principes et démarche de création de logo, avec sortie SVG. |
+| | [pixelfx](https://github.com/patch-gg/pixelfx) | Effets pixel art, et une skill pour créer les vôtres. |
+| | [Astryx](https://github.com/meta/astryx) (Meta) | Un design system open source pensé pour les agents (ce n'est pas une skill). |
+| Marketing et SEO | [marketingskills](https://github.com/coreyhaines31/marketingskills) : [seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit), [ai-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo), [content-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy) | Audit SEO technique et on-page, être cité par les moteurs IA, stratégie de contenu. |
+| Vidéo | [brag](https://github.com/latent-spaces/brag) | Transforme un projet que vous avez construit en courte vidéo de lancement. |
+| | [rea-video](https://github.com/JuneYaooo/rea-video) | Décortique une vidéo plan par plan et explique comment la refaire. |
+| | [video-use](https://github.com/browser-use/video-use) | Monte des vidéos avec un agent de code. |
+
 ## Sources
 
 Vérifié dans la documentation d'Anthropic (en anglais) : [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview), [Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices), [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills), [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) et [Extend Claude with skills](https://code.claude.com/docs/en/skills). Les noms de menus peuvent changer : suivez ces pages en cas d'écart.
