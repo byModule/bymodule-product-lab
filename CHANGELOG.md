@@ -4,6 +4,11 @@
 
 One line per delivery to the live Module learning platform ([bymodule.com](https://bymodule.com)), newest first, since this lab was published. Dates are production release dates. Small fixes are grouped; internal tooling is not listed. What is planned lives in the [roadmap](ROADMAP.md).
 
+## December 2026
+
+- **2026-12-07** · Six curated tool selections for Product Managers (AI, MCP, Claude Code, prototyping, analytics, newsletters) are now open to everyone in the resources.
+- **2026-12-07** · A library of Product Manager templates (AI PRD, user stories, A/B test plan, CLAUDE.md, SKILL.md…) is open to everyone: copy or download each template, with a filled-in example.
+
 ## November 2026
 
 - **2026-11-28** · The Claude Code, AI-built web app and spec writing course pages now answer your frequent questions (duration, level, prerequisites, deliverable).
