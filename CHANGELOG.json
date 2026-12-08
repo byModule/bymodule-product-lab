@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-08",
+    "type": "plateforme",
+    "fr": "Après votre certificat, vous pouvez laisser un avis sur la formation et choisir de le publier sur sa page.",
+    "en": "After your certificate, you can review the course and choose to publish your review on its page."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "plateforme",
+    "fr": "Douze nouveaux guides en accès libre : comparatifs techniques et d'outils, AI Act, garde-fous et observabilité de l'IA, prompts, et une grille pour choisir une formation IA.",
+    "en": "Twelve new free guides: technical and tool comparisons, the EU AI Act, AI guardrails and observability, prompts, and a checklist to choose an AI course."
+  },
+  {
     "date": "2026-12-07",
     "type": "plateforme",
     "fr": "Une bibliothèque de modèles pour Product Managers (PRD IA, user stories, plan de test A/B, CLAUDE.md, SKILL.md…) est en accès libre : vous copiez ou téléchargez chaque modèle, avec un exemple rempli.",

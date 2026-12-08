@@ -6,6 +6,8 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-08** · Twelve new free guides: technical and tool comparisons, the EU AI Act, AI guardrails and observability, prompts, and a checklist to choose an AI course.
+- **2026-12-08** · After your certificate, you can review the course and choose to publish your review on its page.
 - **2026-12-07** · Six curated tool selections for Product Managers (AI, MCP, Claude Code, prototyping, analytics, newsletters) are now open to everyone in the resources.
 - **2026-12-07** · A library of Product Manager templates (AI PRD, user stories, A/B test plan, CLAUDE.md, SKILL.md…) is open to everyone: copy or download each template, with a filled-in example.
 
