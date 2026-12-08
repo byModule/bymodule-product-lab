@@ -4,6 +4,11 @@
 
 Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodule.com](https://bymodule.com)), de la plus récente à la plus ancienne, depuis la publication de ce lab. Les dates sont celles des mises en production. Les petites corrections sont regroupées ; l'outillage interne n'est pas listé. Ce qui est prévu se trouve dans la [roadmap](ROADMAP.fr.md).
 
+## Décembre 2026
+
+- **2026-12-07** · Six sélections commentées d'outils pour Product Managers (IA, MCP, Claude Code, prototypage, analytics, veille) sont en accès libre dans les ressources.
+- **2026-12-07** · Une bibliothèque de modèles pour Product Managers (PRD IA, user stories, plan de test A/B, CLAUDE.md, SKILL.md…) est en accès libre : vous copiez ou téléchargez chaque modèle, avec un exemple rempli.
+
 ## Novembre 2026
 
 - **2026-11-28** · Les fiches des formations Claude Code, création d'app avec un agent IA et écriture de specs répondent désormais à vos questions fréquentes (durée, niveau, prérequis, livrable).
