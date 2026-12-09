@@ -2,7 +2,7 @@
 
 *Version française : [README.fr.md](README.fr.md)*
 
-From October 2026, I publish usage figures for the Module learning platform every month and revenue every quarter. This page explains what is counted, where the numbers come from, and the rules I follow. No figures are published yet: the first file is due on 2 November 2026.
+From October 2026, I publish usage figures for the Module learning platform every month and revenue every quarter. This page explains what is counted, where the numbers come from, and the rules I follow. Published files are listed in the schedule at the bottom of this page.
 
 ## What will be published
 
@@ -38,8 +38,9 @@ Bad numbers are published too. A month with few visits, a low completion rate or
 
 ## Schedule
 
-| File | Covers | Due |
-| --- | --- | --- |
-| `2026-10.md` | Usage, October 2026 | 2 November 2026 |
-| `2026-11.md` | Usage, November 2026 | First Monday of December 2026 |
-| Revenue, Q4 2026 | October to December 2026 | January 2027 |
+| File | Covers | Due | Published |
+| --- | --- | --- | --- |
+| [`2026-10.md`](2026-10.md) | Usage, October 2026 | 2 November 2026 | 9 December 2026 (late) |
+| [`2026-11.md`](2026-11.md) | Usage, November 2026 | First Monday of December 2026 | 9 December 2026 (late) |
+| `2026-12.md` | Usage, December 2026 | First Monday of January 2027 | |
+| Revenue, Q4 2026 | October to December 2026 | January 2027 | |

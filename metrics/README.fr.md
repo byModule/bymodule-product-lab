@@ -2,7 +2,7 @@
 
 *English version: [README.md](README.md)*
 
-Depuis octobre 2026, je publie chaque mois les chiffres d'usage de la plateforme de formation Module, et les revenus chaque trimestre. Cette page explique ce qui est compté, d'où viennent les chiffres et les règles que je suis. Aucun chiffre n'est encore publié : le premier fichier est attendu le 2 novembre 2026.
+Depuis octobre 2026, je publie chaque mois les chiffres d'usage de la plateforme de formation Module, et les revenus chaque trimestre. Cette page explique ce qui est compté, d'où viennent les chiffres et les règles que je suis. Les fichiers publiés sont listés dans le calendrier en bas de page.
 
 ## Ce qui sera publié
 
@@ -38,8 +38,9 @@ Les mauvais chiffres sont publiés aussi. Un mois avec peu de visites, un faible
 
 ## Calendrier
 
-| Fichier | Couvre | Attendu |
-| --- | --- | --- |
-| `2026-10.md` | Usage, octobre 2026 | 2 novembre 2026 |
-| `2026-11.md` | Usage, novembre 2026 | Premier lundi de décembre 2026 |
-| Revenus, T4 2026 | Octobre à décembre 2026 | Janvier 2027 |
+| Fichier | Couvre | Attendu | Publié |
+| --- | --- | --- | --- |
+| [`2026-10.fr.md`](2026-10.fr.md) | Usage, octobre 2026 | 2 novembre 2026 | 9 décembre 2026 (en retard) |
+| [`2026-11.fr.md`](2026-11.fr.md) | Usage, novembre 2026 | Premier lundi de décembre 2026 | 9 décembre 2026 (en retard) |
+| `2026-12.md` | Usage, décembre 2026 | Premier lundi de janvier 2027 | |
+| Revenus, T4 2026 | Octobre à décembre 2026 | Janvier 2027 | |
