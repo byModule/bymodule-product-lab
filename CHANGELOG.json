@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "type": "plateforme",
+    "fr": "Après chaque achat (formation, parcours ou Pass), vous recevez un e-mail de confirmation avec le lien vers votre facture et un accès direct pour commencer.",
+    "en": "After each purchase (course, learning path or Pass), you receive a confirmation email with a link to your invoice and a direct way to get started."
+  },
+  {
     "date": "2026-12-08",
     "type": "plateforme",
     "fr": "Dans « Parcourir », vous filtrez désormais par date de publication et repérez les nouvelles formations grâce au badge « Nouveauté ».",

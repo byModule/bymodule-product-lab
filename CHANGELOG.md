@@ -6,6 +6,7 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-09** · After each purchase (course, learning path or Pass), you receive a confirmation email with a link to your invoice and a direct way to get started.
 - **2026-12-08** · In Browse, you can now filter by publication date and spot new courses with the "New" badge.
 - **2026-12-08** · Newsletter signup now clearly tells you whether it worked, whether the address is already subscribed, or whether something went wrong.
 - **2026-12-08** · Twelve new free guides: technical and tool comparisons, the EU AI Act, AI guardrails and observability, prompts, and a checklist to choose an AI course.
