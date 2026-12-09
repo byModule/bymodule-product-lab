@@ -2,6 +2,18 @@
   {
     "date": "2026-12-08",
     "type": "plateforme",
+    "fr": "Dans « Parcourir », vous filtrez désormais par date de publication et repérez les nouvelles formations grâce au badge « Nouveauté ».",
+    "en": "In Browse, you can now filter by publication date and spot new courses with the \"New\" badge."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "correctif",
+    "fr": "L'inscription à la newsletter vous indique désormais clairement si elle a réussi, si l'adresse est déjà inscrite ou si un problème est survenu.",
+    "en": "Newsletter signup now clearly tells you whether it worked, whether the address is already subscribed, or whether something went wrong."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "plateforme",
     "fr": "Après votre certificat, vous pouvez laisser un avis sur la formation et choisir de le publier sur sa page.",
     "en": "After your certificate, you can review the course and choose to publish your review on its page."
   },
