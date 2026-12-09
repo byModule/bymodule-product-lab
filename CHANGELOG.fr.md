@@ -6,6 +6,8 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-08** · Dans « Parcourir », vous filtrez désormais par date de publication et repérez les nouvelles formations grâce au badge « Nouveauté ».
+- **2026-12-08** · L'inscription à la newsletter vous indique désormais clairement si elle a réussi, si l'adresse est déjà inscrite ou si un problème est survenu.
 - **2026-12-08** · Douze nouveaux guides en accès libre : comparatifs techniques et d'outils, AI Act, garde-fous et observabilité de l'IA, prompts, et une grille pour choisir une formation IA.
 - **2026-12-08** · Après votre certificat, vous pouvez laisser un avis sur la formation et choisir de le publier sur sa page.
 - **2026-12-07** · Six sélections commentées d'outils pour Product Managers (IA, MCP, Claude Code, prototypage, analytics, veille) sont en accès libre dans les ressources.
