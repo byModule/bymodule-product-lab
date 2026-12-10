@@ -6,6 +6,10 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-10** · Inside a course, the contents stay on the left (you can hide them), a focus mode keeps only the content, and a "Leave" button is always visible.
+- **2026-12-10** · Catalogue search and filters are clearer: one-click themes, filters on one line, sorting next to the results.
+- **2026-12-10** · Your dashboard home now gets to the point: the lesson to resume, plus shortcuts to your courses, your paths, the catalogue and your progress.
+- **2026-12-10** · Every course and every path now has its own illustration, so you can see at a glance what it covers in the catalogue.
 - **2026-12-09** · After each purchase (course, learning path or Pass), you receive a confirmation email with a link to your invoice and a direct way to get started.
 - **2026-12-08** · In Browse, you can now filter by publication date and spot new courses with the "New" badge.
 - **2026-12-08** · Newsletter signup now clearly tells you whether it worked, whether the address is already subscribed, or whether something went wrong.

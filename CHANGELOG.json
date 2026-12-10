@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-10",
+    "type": "plateforme",
+    "fr": "Dans une formation, le sommaire reste affiché à gauche (vous pouvez le masquer), un mode concentration ne laisse que le contenu, et le bouton « Quitter » est toujours visible.",
+    "en": "Inside a course, the contents stay on the left (you can hide them), a focus mode keeps only the content, and a \"Leave\" button is always visible."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "plateforme",
+    "fr": "Chaque formation et chaque parcours a désormais sa propre illustration, pour repérer d'un coup d'œil de quoi il s'agit dans le catalogue.",
+    "en": "Every course and every path now has its own illustration, so you can see at a glance what it covers in the catalogue."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "plateforme",
+    "fr": "L'accueil de votre tableau de bord va à l'essentiel : la leçon à reprendre, des raccourcis vers vos cours, vos parcours, le catalogue et votre progression.",
+    "en": "Your dashboard home now gets to the point: the lesson to resume, plus shortcuts to your courses, your paths, the catalogue and your progress."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "plateforme",
+    "fr": "La recherche et les filtres du catalogue sont plus clairs : thèmes en un clic, filtres sur une ligne, tri à côté des résultats.",
+    "en": "Catalogue search and filters are clearer: one-click themes, filters on one line, sorting next to the results."
+  },
+  {
     "date": "2026-12-09",
     "type": "plateforme",
     "fr": "Après chaque achat (formation, parcours ou Pass), vous recevez un e-mail de confirmation avec le lien vers votre facture et un accès direct pour commencer.",
