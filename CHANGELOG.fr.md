@@ -6,6 +6,10 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-10** · Dans une formation, le sommaire reste affiché à gauche (vous pouvez le masquer), un mode concentration ne laisse que le contenu, et le bouton « Quitter » est toujours visible.
+- **2026-12-10** · La recherche et les filtres du catalogue sont plus clairs : thèmes en un clic, filtres sur une ligne, tri à côté des résultats.
+- **2026-12-10** · L'accueil de votre tableau de bord va à l'essentiel : la leçon à reprendre, des raccourcis vers vos cours, vos parcours, le catalogue et votre progression.
+- **2026-12-10** · Chaque formation et chaque parcours a désormais sa propre illustration, pour repérer d'un coup d'œil de quoi il s'agit dans le catalogue.
 - **2026-12-09** · Après chaque achat (formation, parcours ou Pass), vous recevez un e-mail de confirmation avec le lien vers votre facture et un accès direct pour commencer.
 - **2026-12-08** · Dans « Parcourir », vous filtrez désormais par date de publication et repérez les nouvelles formations grâce au badge « Nouveauté ».
 - **2026-12-08** · L'inscription à la newsletter vous indique désormais clairement si elle a réussi, si l'adresse est déjà inscrite ou si un problème est survenu.
