@@ -6,6 +6,8 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-12** · Your Module emails read better on mobile, with each course's cover and a full-width action button.
+- **2026-12-10** · On phones, courses and paths scroll sideways with a swipe instead of a long column.
 - **2026-12-10** · Inside a course, the contents stay on the left (you can hide them), a focus mode keeps only the content, and a "Leave" button is always visible.
 - **2026-12-10** · Catalogue search and filters are clearer: one-click themes, filters on one line, sorting next to the results.
 - **2026-12-10** · Your dashboard home now gets to the point: the lesson to resume, plus shortcuts to your courses, your paths, the catalogue and your progress.
