@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-12",
+    "type": "plateforme",
+    "fr": "Vos e-mails Module sont plus lisibles sur mobile, avec la couverture de chaque formation et un bouton d'action pleine largeur.",
+    "en": "Your Module emails read better on mobile, with each course's cover and a full-width action button."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "plateforme",
+    "fr": "Sur mobile, les formations et les parcours défilent horizontalement, en glissant, au lieu d'une longue colonne.",
+    "en": "On phones, courses and paths scroll sideways with a swipe instead of a long column."
+  },
+  {
     "date": "2026-12-10",
     "type": "plateforme",
     "fr": "Dans une formation, le sommaire reste affiché à gauche (vous pouvez le masquer), un mode concentration ne laisse que le contenu, et le bouton « Quitter » est toujours visible.",

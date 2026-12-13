@@ -6,6 +6,8 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-12** · Vos e-mails Module sont plus lisibles sur mobile, avec la couverture de chaque formation et un bouton d'action pleine largeur.
+- **2026-12-10** · Sur mobile, les formations et les parcours défilent horizontalement, en glissant, au lieu d'une longue colonne.
 - **2026-12-10** · Dans une formation, le sommaire reste affiché à gauche (vous pouvez le masquer), un mode concentration ne laisse que le contenu, et le bouton « Quitter » est toujours visible.
 - **2026-12-10** · La recherche et les filtres du catalogue sont plus clairs : thèmes en un clic, filtres sur une ligne, tri à côté des résultats.
 - **2026-12-10** · L'accueil de votre tableau de bord va à l'essentiel : la leçon à reprendre, des raccourcis vers vos cours, vos parcours, le catalogue et votre progression.
