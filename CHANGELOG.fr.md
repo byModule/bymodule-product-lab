@@ -6,6 +6,12 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-15** · La page Réviser affiche bien les cartes de toutes vos formations, terminées ou en cours.
+- **2026-12-15** · « Modifier mon objectif » change directement votre temps de la semaine, et la page Réviser puise toujours dans toutes vos formations, terminées ou en cours.
+- **2026-12-15** · Une page Réviser propose des séances de 5 minutes : questions d'entraînement et notions clés des leçons que vous avez suivies, qui reviennent au bon moment.
+- **2026-12-15** · Le vendredi, un rappel vous indique le temps qu'il vous reste pour tenir votre objectif de la semaine.
+- **2026-12-15** · Un objectif de la semaine, tiré du temps que vous avez choisi, et une série de semaines tenues remplacent la série de jours.
+- **2026-12-15** · Une page présente désormais tout ce que comprend le Pass Module : formations, parcours, certificats, facturation et questions fréquentes.
 - **2026-12-12** · Vos e-mails Module sont plus lisibles sur mobile, avec la couverture de chaque formation et un bouton d'action pleine largeur.
 - **2026-12-10** · Sur mobile, les formations et les parcours défilent horizontalement, en glissant, au lieu d'une longue colonne.
 - **2026-12-10** · Dans une formation, le sommaire reste affiché à gauche (vous pouvez le masquer), un mode concentration ne laisse que le contenu, et le bouton « Quitter » est toujours visible.

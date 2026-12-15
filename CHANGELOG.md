@@ -6,6 +6,12 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-15** · The Review page now shows the cards of all your courses, finished or ongoing.
+- **2026-12-15** · "Change my goal" now sets your weekly time directly, and the Review page always draws on all your courses, finished or ongoing.
+- **2026-12-15** · A new Review page offers 5-minute sessions: practice questions and key concepts from the lessons you followed, coming back at the right time.
+- **2026-12-15** · On Fridays, a reminder tells you how much time is left to reach your weekly goal.
+- **2026-12-15** · A weekly goal based on the time you chose, and a streak of weeks kept, replace the daily streak.
+- **2026-12-15** · A new page now explains everything the Module Pass includes: courses, learning paths, certificates, billing and FAQ.
 - **2026-12-12** · Your Module emails read better on mobile, with each course's cover and a full-width action button.
 - **2026-12-10** · On phones, courses and paths scroll sideways with a swipe instead of a long column.
 - **2026-12-10** · Inside a course, the contents stay on the left (you can hide them), a focus mode keeps only the content, and a "Leave" button is always visible.
