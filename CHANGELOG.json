@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-15",
+    "type": "correctif",
+    "fr": "La page Réviser affiche bien les cartes de toutes vos formations, terminées ou en cours.",
+    "en": "The Review page now shows the cards of all your courses, finished or ongoing."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "correctif",
+    "fr": "« Modifier mon objectif » change directement votre temps de la semaine, et la page Réviser puise toujours dans toutes vos formations, terminées ou en cours.",
+    "en": "\"Change my goal\" now sets your weekly time directly, and the Review page always draws on all your courses, finished or ongoing."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "plateforme",
+    "fr": "Un objectif de la semaine, tiré du temps que vous avez choisi, et une série de semaines tenues remplacent la série de jours.",
+    "en": "A weekly goal based on the time you chose, and a streak of weeks kept, replace the daily streak."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "plateforme",
+    "fr": "Le vendredi, un rappel vous indique le temps qu'il vous reste pour tenir votre objectif de la semaine.",
+    "en": "On Fridays, a reminder tells you how much time is left to reach your weekly goal."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "plateforme",
+    "fr": "Une page Réviser propose des séances de 5 minutes : questions d'entraînement et notions clés des leçons que vous avez suivies, qui reviennent au bon moment.",
+    "en": "A new Review page offers 5-minute sessions: practice questions and key concepts from the lessons you followed, coming back at the right time."
+  },
+  {
+    "date": "2026-12-15",
+    "type": "plateforme",
+    "fr": "Une page présente désormais tout ce que comprend le Pass Module : formations, parcours, certificats, facturation et questions fréquentes.",
+    "en": "A new page now explains everything the Module Pass includes: courses, learning paths, certificates, billing and FAQ."
+  },
+  {
     "date": "2026-12-12",
     "type": "plateforme",
     "fr": "Vos e-mails Module sont plus lisibles sur mobile, avec la couverture de chaque formation et un bouton d'action pleine largeur.",
