@@ -6,6 +6,8 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-28** · From the About page, you can open the Product Lab, which shows Module's decisions, roadmap and usage figures in public.
+- **2026-12-28** · Five comparison guides (MCP or API, Skills or MCP, RAG or fine-tuning, Claude Code or Cursor, Claude or ChatGPT) now include a table that shows you the differences at a glance, and four others link you to their official sources.
 - **2026-12-15** · The Review page now shows the cards of all your courses, finished or ongoing.
 - **2026-12-15** · "Change my goal" now sets your weekly time directly, and the Review page always draws on all your courses, finished or ongoing.
 - **2026-12-15** · A new Review page offers 5-minute sessions: practice questions and key concepts from the lessons you followed, coming back at the right time.

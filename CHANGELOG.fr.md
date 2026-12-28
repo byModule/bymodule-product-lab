@@ -6,6 +6,8 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-28** · Depuis la page À propos, vous pouvez ouvrir le Product Lab, qui montre en public les décisions, la feuille de route et les chiffres d'usage de Module.
+- **2026-12-28** · Cinq guides comparatifs (MCP ou API, Skills ou MCP, RAG ou fine-tuning, Claude Code ou Cursor, Claude ou ChatGPT) contiennent maintenant un tableau qui vous montre les différences d'un coup d'œil, et quatre autres vous renvoient vers leurs sources officielles.
 - **2026-12-15** · La page Réviser affiche bien les cartes de toutes vos formations, terminées ou en cours.
 - **2026-12-15** · « Modifier mon objectif » change directement votre temps de la semaine, et la page Réviser puise toujours dans toutes vos formations, terminées ou en cours.
 - **2026-12-15** · Une page Réviser propose des séances de 5 minutes : questions d'entraînement et notions clés des leçons que vous avez suivies, qui reviennent au bon moment.
