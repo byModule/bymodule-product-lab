@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "plateforme",
+    "fr": "Cinq guides comparatifs (MCP ou API, Skills ou MCP, RAG ou fine-tuning, Claude Code ou Cursor, Claude ou ChatGPT) contiennent maintenant un tableau qui vous montre les différences d'un coup d'œil, et quatre autres vous renvoient vers leurs sources officielles.",
+    "en": "Five comparison guides (MCP or API, Skills or MCP, RAG or fine-tuning, Claude Code or Cursor, Claude or ChatGPT) now include a table that shows you the differences at a glance, and four others link you to their official sources."
+  },
+  {
+    "date": "2026-12-28",
+    "type": "plateforme",
+    "fr": "Depuis la page À propos, vous pouvez ouvrir le Product Lab, qui montre en public les décisions, la feuille de route et les chiffres d'usage de Module.",
+    "en": "From the About page, you can open the Product Lab, which shows Module's decisions, roadmap and usage figures in public."
+  },
+  {
     "date": "2026-12-15",
     "type": "correctif",
     "fr": "La page Réviser affiche bien les cartes de toutes vos formations, terminées ou en cours.",
