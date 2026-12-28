@@ -6,6 +6,11 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-28** · Vous pouvez télécharger trois nouveaux modèles : un PRD pour Claude Code, un fichier AGENTS.md et un jeu de test d'évals IA en CSV.
+- **2026-12-28** · Vous recevez le lendemain un lien vers la leçon où vous vous êtes arrêté, et le lecteur vous indique la suite de votre parcours.
+- **2026-12-28** · Vous pouvez lire une leçon complète de chaque formation sans créer de compte, puis reprendre à la suite après votre inscription.
+- **2026-12-28** · Les nouveaux comptes reçoivent une notification de bienvenue et ne voient plus les annonces publiées avant leur inscription.
+- **2026-12-28** · Les pages des formations affichent maintenant les prix et la formation offerte, et l'inscription mène plus vite à votre première leçon.
 - **2026-12-28** · Depuis la page À propos, vous pouvez ouvrir le Product Lab, qui montre en public les décisions, la feuille de route et les chiffres d'usage de Module.
 - **2026-12-28** · Cinq guides comparatifs (MCP ou API, Skills ou MCP, RAG ou fine-tuning, Claude Code ou Cursor, Claude ou ChatGPT) contiennent maintenant un tableau qui vous montre les différences d'un coup d'œil, et quatre autres vous renvoient vers leurs sources officielles.
 - **2026-12-15** · La page Réviser affiche bien les cartes de toutes vos formations, terminées ou en cours.

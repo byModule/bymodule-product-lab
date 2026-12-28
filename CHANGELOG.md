@@ -6,6 +6,11 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-28** · You can download three new templates: a PRD for Claude Code, an AGENTS.md file and an AI evals test set in CSV.
+- **2026-12-28** · The next day, you get a link to the lesson where you stopped, and the player shows you what comes next in your path.
+- **2026-12-28** · You can read one full lesson of every course without an account, then pick up where you left off once you sign up.
+- **2026-12-28** · New accounts get a welcome notification and no longer see announcements published before they signed up.
+- **2026-12-28** · Course pages now show prices and your free first course, and signing up takes you to your first lesson faster.
 - **2026-12-28** · From the About page, you can open the Product Lab, which shows Module's decisions, roadmap and usage figures in public.
 - **2026-12-28** · Five comparison guides (MCP or API, Skills or MCP, RAG or fine-tuning, Claude Code or Cursor, Claude or ChatGPT) now include a table that shows you the differences at a glance, and four others link you to their official sources.
 - **2026-12-15** · The Review page now shows the cards of all your courses, finished or ongoing.
