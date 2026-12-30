@@ -87,7 +87,7 @@ Courses are written as structured source files, not as page layouts. A content c
 
 The content standard defines lesson structure, learning outcomes, prerequisites, misconceptions, sources with verification dates, and assessments. Automated linting enforces it. The quiz checks, for example, reject answer patterns that give the correct option away. **(Shipped)**
 
-The catalogue currently holds 31 courses, each written in French and English. The compiler guarantees structural consistency. It does not guarantee pedagogical quality, which is reviewed separately. **(Shipped)**
+The catalogue currently holds 37 courses, each written in French and English. The compiler guarantees structural consistency. It does not guarantee pedagogical quality, which is reviewed separately. **(Shipped)**
 
 The knowledge layer is the foundation for later retrieval work. **It does not mean a retrieval system or a Learning Copilot is deployed.** See §8.
 

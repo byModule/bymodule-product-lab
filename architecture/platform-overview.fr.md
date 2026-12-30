@@ -87,7 +87,7 @@ Les formations sont écrites sous forme de fichiers sources structurés, pas de 
 
 Le standard de contenu définit la structure des leçons, les objectifs pédagogiques, les prérequis, les idées reçues, les sources avec leur date de vérification, et les évaluations. Un lint automatique le fait respecter. Les contrôles des quiz rejettent par exemple les schémas de réponses qui trahissent la bonne option. **(Livré)**
 
-Le catalogue compte aujourd'hui 31 formations, chacune écrite en français et en anglais. Le compilateur garantit la cohérence de la structure. Il ne garantit pas la qualité pédagogique, qui est relue séparément. **(Livré)**
+Le catalogue compte aujourd'hui 37 formations, chacune écrite en français et en anglais. Le compilateur garantit la cohérence de la structure. Il ne garantit pas la qualité pédagogique, qui est relue séparément. **(Livré)**
 
 La couche de connaissances est le socle d'un futur travail de recherche documentaire automatisée. **Elle ne signifie pas qu'un système de recherche documentaire ou un Learning Copilot est déployé.** Voir §8.
 

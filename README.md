@@ -39,7 +39,7 @@ When I published this lab in September, it held a case study and an architecture
 
 The shipped platform described in the [first case study](case-studies/01-building-bymodule-from-0-to-1.md) includes:
 
-- A catalogue of 31 courses, each created in French and English against a structured content standard.
+- A catalogue of 37 courses, each created in French and English against a structured content standard.
 - Course discovery, programme pages with learning objectives and deliverables, and search.
 - Accounts, a learner dashboard, learning paths, and step-level progress.
 - Learning statistics and certificates.

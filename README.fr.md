@@ -39,7 +39,7 @@ La [boîte à outils](toolkit/README.fr.md) rassemble du matériel réutilisable
 
 La plateforme livrée, décrite dans la [première étude de cas](case-studies/01-building-bymodule-from-0-to-1.fr.md), comprend :
 
-- Un catalogue de 31 formations, chacune créée en français et en anglais selon un standard de contenu structuré.
+- Un catalogue de 37 formations, chacune créée en français et en anglais selon un standard de contenu structuré.
 - La découverte des formations, des pages programme avec objectifs pédagogiques et livrables, et une recherche.
 - Des comptes, un tableau de bord apprenant, des parcours et une progression étape par étape.
 - Des statistiques d'apprentissage et des certificats.
