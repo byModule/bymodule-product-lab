@@ -6,6 +6,20 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-31** · The kit of the "Build a High-End Website" course can be bought in one click, even if you already have it as your free course.
+- **2026-12-31** · The kit of the "Build a High-End Website with Claude Code" course now has its own presentation page, and can be downloaded in English or French.
+- **2026-12-31** · After buying the "Build a High-End Website with Claude Code" course (or with the Pass), you can download the full production system used for real client projects as a bonus.
+- **2026-12-30** · New advanced course: build a high-end website with Claude Code, from visual direction to production on Cloudflare.
+- **2026-12-30** · The six new courses now have practice questions: you can go over them from the Review page.
+- **2026-12-30** · The "AI Every Day" path now also teaches you to hand your recurring tasks to routines you control.
+- **2026-12-30** · Bring an AI-generated app up to standard with the new course "From Vibe Coding to Agentic Engineering: Ship Fast, Keep the Quality Bar".
+- **2026-12-30** · Connect your form, email, CRM and spreadsheet in one process with the new course "Automate Everything with AI: Connect Your Tools and Processes".
+- **2026-12-30** · Get hands-on with every useful Claude Code feature, no terminal needed, in the new course "Mastering Claude Code".
+- **2026-12-30** · Build, limit and test your first AI agent with the new course "Think Like Your Agents: Build Your First AI Agent".
+- **2026-12-30** · Put a real business website online without writing code with the new course "Build a website with Claude".
+- **2026-12-30** · Hand your weekly tasks to Claude or ChatGPT with the new course "Automate Your Week with Claude and ChatGPT".
+- **2026-12-30** · You will find a selection of 14 courses, videos and docs in the resources to learn AI agents, step by step.
+- **2026-12-30** · You get eight updated AI courses, including a new lesson on letting Claude Code work without you, then verifying what it did.
 - **2026-12-28** · You can download three new templates: a PRD for Claude Code, an AGENTS.md file and an AI evals test set in CSV.
 - **2026-12-28** · The next day, you get a link to the lesson where you stopped, and the player shows you what comes next in your path.
 - **2026-12-28** · You can read one full lesson of every course without an account, then pick up where you left off once you sign up.

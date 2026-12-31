@@ -6,6 +6,20 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-31** · Le kit de la formation « Créer un site web haut de gamme » s'achète en un clic, même si vous avez déjà la formation en offerte.
+- **2026-12-31** · Le kit de la formation « Créer un site web haut de gamme avec Claude Code » a maintenant sa page de présentation, et se télécharge en français ou en anglais.
+- **2026-12-31** · Après l'achat de la formation « Créer un site web haut de gamme avec Claude Code » (ou avec le Pass), vous pouvez télécharger en bonus le système complet utilisé en production pour des projets clients réels.
+- **2026-12-30** · Nouvelle formation avancée : créer un site web haut de gamme avec Claude Code, de la direction visuelle à la mise en production sur Cloudflare.
+- **2026-12-30** · Les six nouvelles formations ont leurs questions d'entraînement : vous pouvez les revoir depuis la page Réviser.
+- **2026-12-30** · Le parcours « L'IA au quotidien » vous apprend aussi à confier vos tâches régulières à des routines que vous contrôlez.
+- **2026-12-30** · Vous remettez à niveau une app générée par IA avec la nouvelle formation « Du vibe coding à l'ingénierie agentique : livrer vite sans baisser la qualité ».
+- **2026-12-30** · Vous reliez formulaire, e-mail, CRM et tableur dans un même processus avec la nouvelle formation « Tout automatiser grâce à l'IA : relier vos outils et vos processus ».
+- **2026-12-30** · Vous prenez en main toutes les fonctions utiles de Claude Code, sans terminal, avec la nouvelle formation « Maîtriser Claude Code ».
+- **2026-12-30** · Vous construisez, bornez et testez votre premier agent IA avec la nouvelle formation « Pensez comme vos agents : construisez votre premier agent IA ».
+- **2026-12-30** · Vous mettez en ligne un vrai site vitrine sans écrire de code avec la nouvelle formation « Créer un site internet avec Claude ».
+- **2026-12-30** · Vous confiez à Claude ou ChatGPT vos tâches de chaque semaine avec la nouvelle formation « Automatisez votre semaine avec Claude et ChatGPT ».
+- **2026-12-30** · Vous trouvez dans les ressources une sélection de 14 cours, vidéos et documentations pour apprendre les agents IA, étape par étape.
+- **2026-12-30** · Vous retrouvez huit formations IA mises à jour, dont une nouvelle leçon pour laisser Claude Code travailler sans vous, puis vérifier son travail.
 - **2026-12-28** · Vous pouvez télécharger trois nouveaux modèles : un PRD pour Claude Code, un fichier AGENTS.md et un jeu de test d'évals IA en CSV.
 - **2026-12-28** · Vous recevez le lendemain un lien vers la leçon où vous vous êtes arrêté, et le lecteur vous indique la suite de votre parcours.
 - **2026-12-28** · Vous pouvez lire une leçon complète de chaque formation sans créer de compte, puis reprendre à la suite après votre inscription.
