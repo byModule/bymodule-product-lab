@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-31",
+    "type": "plateforme",
+    "fr": "Trois nouveaux guides gratuits vous aident à viser un poste de Product Manager IA : le métier et ses compétences, l'entretien, le portfolio.",
+    "en": "Three new free guides help you aim for an AI Product Manager role: the job and its skills, the interview, the portfolio."
+  },
+  {
+    "date": "2026-12-31",
     "type": "formation",
     "fr": "Après l'achat de la formation « Créer un site web haut de gamme avec Claude Code » (ou avec le Pass), vous pouvez télécharger en bonus le système complet utilisé en production pour des projets clients réels.",
     "en": "After buying the \"Build a High-End Website with Claude Code\" course (or with the Pass), you can download the full production system used for real client projects as a bonus."
