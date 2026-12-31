@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-31",
+    "type": "formation",
+    "fr": "Après l'achat de la formation « Créer un site web haut de gamme avec Claude Code » (ou avec le Pass), vous pouvez télécharger en bonus le système complet utilisé en production pour des projets clients réels.",
+    "en": "After buying the \"Build a High-End Website with Claude Code\" course (or with the Pass), you can download the full production system used for real client projects as a bonus."
+  },
+  {
+    "date": "2026-12-31",
+    "type": "plateforme",
+    "fr": "Le kit de la formation « Créer un site web haut de gamme avec Claude Code » a maintenant sa page de présentation, et se télécharge en français ou en anglais.",
+    "en": "The kit of the \"Build a High-End Website with Claude Code\" course now has its own presentation page, and can be downloaded in English or French."
+  },
+  {
+    "date": "2026-12-31",
+    "type": "plateforme",
+    "fr": "Le kit de la formation « Créer un site web haut de gamme » s'achète en un clic, même si vous avez déjà la formation en offerte.",
+    "en": "The kit of the \"Build a High-End Website\" course can be bought in one click, even if you already have it as your free course."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Nouvelle formation avancée : créer un site web haut de gamme avec Claude Code, de la direction visuelle à la mise en production sur Cloudflare.",
+    "en": "New advanced course: build a high-end website with Claude Code, from visual direction to production on Cloudflare."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Les six nouvelles formations ont leurs questions d'entraînement : vous pouvez les revoir depuis la page Réviser.",
+    "en": "The six new courses now have practice questions: you can go over them from the Review page."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous retrouvez huit formations IA mises à jour, dont une nouvelle leçon pour laisser Claude Code travailler sans vous, puis vérifier son travail.",
+    "en": "You get eight updated AI courses, including a new lesson on letting Claude Code work without you, then verifying what it did."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "plateforme",
+    "fr": "Vous trouvez dans les ressources une sélection de 14 cours, vidéos et documentations pour apprendre les agents IA, étape par étape.",
+    "en": "You will find a selection of 14 courses, videos and docs in the resources to learn AI agents, step by step."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous confiez à Claude ou ChatGPT vos tâches de chaque semaine avec la nouvelle formation « Automatisez votre semaine avec Claude et ChatGPT ».",
+    "en": "Hand your weekly tasks to Claude or ChatGPT with the new course \"Automate Your Week with Claude and ChatGPT\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous mettez en ligne un vrai site vitrine sans écrire de code avec la nouvelle formation « Créer un site internet avec Claude ».",
+    "en": "Put a real business website online without writing code with the new course \"Build a website with Claude\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous construisez, bornez et testez votre premier agent IA avec la nouvelle formation « Pensez comme vos agents : construisez votre premier agent IA ».",
+    "en": "Build, limit and test your first AI agent with the new course \"Think Like Your Agents: Build Your First AI Agent\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous prenez en main toutes les fonctions utiles de Claude Code, sans terminal, avec la nouvelle formation « Maîtriser Claude Code ».",
+    "en": "Get hands-on with every useful Claude Code feature, no terminal needed, in the new course \"Mastering Claude Code\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous reliez formulaire, e-mail, CRM et tableur dans un même processus avec la nouvelle formation « Tout automatiser grâce à l'IA : relier vos outils et vos processus ».",
+    "en": "Connect your form, email, CRM and spreadsheet in one process with the new course \"Automate Everything with AI: Connect Your Tools and Processes\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "formation",
+    "fr": "Vous remettez à niveau une app générée par IA avec la nouvelle formation « Du vibe coding à l'ingénierie agentique : livrer vite sans baisser la qualité ».",
+    "en": "Bring an AI-generated app up to standard with the new course \"From Vibe Coding to Agentic Engineering: Ship Fast, Keep the Quality Bar\"."
+  },
+  {
+    "date": "2026-12-30",
+    "type": "parcours",
+    "fr": "Le parcours « L'IA au quotidien » vous apprend aussi à confier vos tâches régulières à des routines que vous contrôlez.",
+    "en": "The \"AI Every Day\" path now also teaches you to hand your recurring tasks to routines you control."
+  },
+  {
     "date": "2026-12-28",
     "type": "plateforme",
     "fr": "Vous pouvez télécharger trois nouveaux modèles : un PRD pour Claude Code, un fichier AGENTS.md et un jeu de test d'évals IA en CSV.",
