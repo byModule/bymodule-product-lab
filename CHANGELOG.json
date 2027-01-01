@@ -2,6 +2,12 @@
   {
     "date": "2026-12-31",
     "type": "plateforme",
+    "fr": "Prenez des notes et surlignez des passages pendant vos leçons, retrouvez-les dans « Mes notes » et révisez-les au bon moment.",
+    "en": "Take notes and highlight passages during your lessons, find them in “My notes” and review them at the right time."
+  },
+  {
+    "date": "2026-12-31",
+    "type": "plateforme",
     "fr": "Trois nouveaux guides gratuits vous aident à viser un poste de Product Manager IA : le métier et ses compétences, l'entretien, le portfolio.",
     "en": "Three new free guides help you aim for an AI Product Manager role: the job and its skills, the interview, the portfolio."
   },
