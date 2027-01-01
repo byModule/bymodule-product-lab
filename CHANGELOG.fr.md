@@ -6,6 +6,7 @@ Une ligne par livraison sur la plateforme de formation Module en ligne ([bymodul
 
 ## Décembre 2026
 
+- **2026-12-31** · Prenez des notes et surlignez des passages pendant vos leçons, retrouvez-les dans « Mes notes » et révisez-les au bon moment.
 - **2026-12-31** · Trois nouveaux guides gratuits vous aident à viser un poste de Product Manager IA : le métier et ses compétences, l'entretien, le portfolio.
 - **2026-12-31** · Le kit de la formation « Créer un site web haut de gamme » s'achète en un clic, même si vous avez déjà la formation en offerte.
 - **2026-12-31** · Le kit de la formation « Créer un site web haut de gamme avec Claude Code » a maintenant sa page de présentation, et se télécharge en français ou en anglais.

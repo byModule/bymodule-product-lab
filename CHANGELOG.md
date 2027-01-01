@@ -6,6 +6,7 @@ One line per delivery to the live Module learning platform ([bymodule.com](https
 
 ## December 2026
 
+- **2026-12-31** · Take notes and highlight passages during your lessons, find them in “My notes” and review them at the right time.
 - **2026-12-31** · Three new free guides help you aim for an AI Product Manager role: the job and its skills, the interview, the portfolio.
 - **2026-12-31** · The kit of the "Build a High-End Website" course can be bought in one click, even if you already have it as your free course.
 - **2026-12-31** · The kit of the "Build a High-End Website with Claude Code" course now has its own presentation page, and can be downloaded in English or French.
